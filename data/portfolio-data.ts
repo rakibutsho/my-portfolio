@@ -247,7 +247,7 @@ export const PORTFOLIO_DATA = {
   experience: [
     {
       role: "Junior Executive, Front End (Full-Stack Contributions)",
-      company: "SM Technology",
+      company: "SM Technology IT Limited",
       location: "Dhaka, Bangladesh",
       period: "April 2025 – Present",
       type: "Full-Time",
