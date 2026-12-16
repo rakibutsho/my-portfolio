@@ -3,6 +3,8 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import VisitorTracker from "@/components/VisitorTracker";
+import MotionProvider from "@/components/MotionProvider";
+import { PORTFOLIO_DATA } from "@/data/portfolio-data";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -73,14 +75,38 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+  const personJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: PORTFOLIO_DATA.profile.fullName,
+    alternateName: PORTFOLIO_DATA.profile.preferredName,
+    jobTitle: PORTFOLIO_DATA.profile.role,
+    url: PORTFOLIO_DATA.profile.website,
+    email: `mailto:${PORTFOLIO_DATA.profile.email}`,
+    sameAs: [
+      PORTFOLIO_DATA.profile.github,
+      PORTFOLIO_DATA.profile.linkedin,
+      PORTFOLIO_DATA.profile.devto,
+    ],
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Dhaka",
+      addressCountry: "BD",
+    },
+  };
+
   return (
     <html
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col bg-surface-canvas text-foreground">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <VisitorTracker />
-        {children}
+        <MotionProvider>{children}</MotionProvider>
         <Analytics />
       </body>
     </html>

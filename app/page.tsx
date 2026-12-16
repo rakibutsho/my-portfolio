@@ -1,4 +1,5 @@
 import Navbar from "@/components/Navbar";
+import CommandPalette from "@/components/CommandPalette";
 import Hero from "@/components/Hero";
 import MetricsStrip from "@/components/MetricsStrip";
 import Projects from "@/components/Projects";
@@ -10,18 +11,29 @@ import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#090a0f] text-slate-100 selection:bg-indigo-500/30 selection:text-white flex flex-col font-sans">
+    <div className="min-h-screen bg-surface-canvas text-foreground selection:bg-indigo-500/30 selection:text-white flex flex-col font-sans">
+      {/* Accessible Skip Link */}
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[120] focus:px-4 focus:py-2.5 focus:rounded-lg focus:bg-indigo-600 focus:text-white focus:text-sm focus:font-semibold focus:shadow-lg"
+      >
+        Skip to main content
+      </a>
+
       {/* Sticky Top Navigation */}
       <Navbar />
 
-      <main className="flex-1 flex flex-col">
+      {/* Global Command Palette (⌘K / Ctrl+K) */}
+      <CommandPalette />
+
+      <main id="main-content" className="flex-1 flex flex-col">
         {/* Above-The-Fold Hero Section */}
         <Hero />
 
-        {/* Verified Impact Metrics Bar */}
+        {/* Architectural Hairline Metrics Strip */}
         <MetricsStrip />
 
-        {/* Flagship Projects Section */}
+        {/* Flagship Bento Projects Section */}
         <Projects />
 
         {/* Technical Arsenal & Systems Matrix */}
@@ -33,7 +45,7 @@ export default function Home() {
         {/* Academics, Degrees & Community Leadership */}
         <Education />
 
-        {/* Frictionless Contact & 1-Click Email Copy */}
+        {/* Frictionless Contact & 1-Click Copy */}
         <Contact />
       </main>
 

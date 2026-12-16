@@ -10,6 +10,8 @@
 !.yarn/releases
 !.yarn/versions
 
+.agents
+
 # testing
 /coverage
 
@@ -30,8 +32,9 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# env files (keep secrets ignored, allow template)
 .env*
+!.env.example
 
 # vercel
 .vercel
