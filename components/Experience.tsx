@@ -5,6 +5,12 @@ import { Calendar, MapPin } from "lucide-react";
 import { motion } from "motion/react";
 
 export default function Experience() {
+  const roleCount = PORTFOLIO_DATA.experience.length;
+  const experienceMetric = PORTFOLIO_DATA.metrics.find((m) =>
+    m.label.toLowerCase().includes("experience")
+  );
+  const experienceValue = experienceMetric?.value?.trim();
+
   return (
     <section
       id="experience"
@@ -32,11 +38,13 @@ export default function Experience() {
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-2 text-xs font-mono">
               <span className="px-2.5 py-1 rounded-md bg-surface-base border border-border-subtle text-slate-300">
-                3 Roles
+                {roleCount} {roleCount === 1 ? "Role" : "Roles"}
               </span>
-              <span className="px-2.5 py-1 rounded-md bg-emerald-500/10 border border-emerald-500/20 text-emerald-300">
-                1.5+ yrs production
-              </span>
+              {experienceValue && (
+                <span className="px-2.5 py-1 rounded-md bg-emerald-500/10 border border-emerald-500/20 text-emerald-300">
+                  {experienceValue} yrs production
+                </span>
+              )}
             </div>
           </motion.div>
 

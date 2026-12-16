@@ -107,7 +107,7 @@ export default function Hero() {
               className="space-y-2.5"
             >
               <p className="text-xs uppercase tracking-[0.16em] font-mono text-indigo-400 font-semibold">
-                Full-Stack Software Engineer
+                {PORTFOLIO_DATA.profile.role}
               </p>
               <h1 className="text-4xl sm:text-5xl lg:text-[3.5rem] font-bold tracking-[-0.03em] text-white leading-[1.08] text-balance">
                 <span className="text-slate-300 font-medium text-2xl sm:text-3xl lg:text-4xl block mb-1 tracking-tight">

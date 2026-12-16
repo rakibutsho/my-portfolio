@@ -13,11 +13,11 @@ export default function Footer() {
           <span className="hidden sm:inline text-slate-600" aria-hidden="true">
             ·
           </span>
-          <span>Full-Stack Software Engineer</span>
+          <span>{PORTFOLIO_DATA.profile.role}</span>
           <span className="hidden sm:inline text-slate-600" aria-hidden="true">
             ·
           </span>
-          <span>Dhaka, Bangladesh</span>
+          <span>{PORTFOLIO_DATA.profile.location}</span>
         </div>
 
         {/* Right */}
