@@ -27,7 +27,7 @@
       "subtext": "Achieved via modular reusable design system across 3+ core products"
     },
     {
-      "value": "1.5+",
+      "value": "2+",
       "label": "Years Experience",
       "subtext": "End-to-end full-stack engineering & Linux VPS deployment"
     },
@@ -117,29 +117,68 @@
       {
         "label": "Languages & Core Runtimes",
         "skills": [
-          { "name": "TypeScript", "highlight": true },
-          { "name": "JavaScript (ES6+)", "highlight": true },
-          { "name": "SQL", "highlight": true },
-          { "name": "Go (Golang)", "highlight": false }
+          {
+            "name": "TypeScript",
+            "highlight": true
+          },
+          {
+            "name": "JavaScript (ES6+)",
+            "highlight": true
+          },
+          {
+            "name": "SQL",
+            "highlight": true
+          },
+          {
+            "name": "Go (Golang)",
+            "highlight": false
+          }
         ]
       },
       {
         "label": "Frontend & UI Architecture",
         "skills": [
-          { "name": "Next.js (App Router)", "highlight": true },
-          { "name": "React.js", "highlight": true },
-          { "name": "Tailwind CSS", "highlight": true },
-          { "name": "Redux Toolkit", "highlight": false }
+          {
+            "name": "Next.js (App Router)",
+            "highlight": true
+          },
+          {
+            "name": "React.js",
+            "highlight": true
+          },
+          {
+            "name": "Tailwind CSS",
+            "highlight": true
+          },
+          {
+            "name": "Redux Toolkit",
+            "highlight": false
+          }
         ]
       },
       {
         "label": "Backend & System APIs",
         "skills": [
-          { "name": "Node.js", "highlight": true },
-          { "name": "Express.js", "highlight": true },
-          { "name": "REST APIs", "highlight": true },
-          { "name": "WebSockets", "highlight": true },
-          { "name": "Prisma ORM", "highlight": true }
+          {
+            "name": "Node.js",
+            "highlight": true
+          },
+          {
+            "name": "Express.js",
+            "highlight": true
+          },
+          {
+            "name": "REST APIs",
+            "highlight": true
+          },
+          {
+            "name": "WebSockets",
+            "highlight": true
+          },
+          {
+            "name": "Prisma ORM",
+            "highlight": true
+          }
         ]
       }
     ],
@@ -147,29 +186,68 @@
       {
         "label": "Data Architecture & Storage",
         "skills": [
-          { "name": "PostgreSQL", "highlight": true },
-          { "name": "MongoDB", "highlight": true },
-          { "name": "Firebase", "highlight": false }
+          {
+            "name": "PostgreSQL",
+            "highlight": true
+          },
+          {
+            "name": "MongoDB",
+            "highlight": true
+          },
+          {
+            "name": "Firebase",
+            "highlight": false
+          }
         ]
       },
       {
         "label": "Server & Infrastructure Management",
         "skills": [
-          { "name": "Linux VPS", "highlight": true },
-          { "name": "Docker", "highlight": true },
-          { "name": "Nginx", "highlight": true },
-          { "name": "PM2 Daemon", "highlight": true }
+          {
+            "name": "Linux VPS",
+            "highlight": true
+          },
+          {
+            "name": "Docker",
+            "highlight": true
+          },
+          {
+            "name": "Nginx",
+            "highlight": true
+          },
+          {
+            "name": "PM2 Daemon",
+            "highlight": true
+          }
         ]
       },
       {
         "label": "Delivery, CI/CD & Tooling",
         "skills": [
-          { "name": "Git", "highlight": false },
-          { "name": "GitHub", "highlight": false },
-          { "name": "GitHub Actions", "highlight": true },
-          { "name": "Vercel", "highlight": true },
-          { "name": "Postman", "highlight": false },
-          { "name": "VS Code", "highlight": false }
+          {
+            "name": "Git",
+            "highlight": false
+          },
+          {
+            "name": "GitHub",
+            "highlight": false
+          },
+          {
+            "name": "GitHub Actions",
+            "highlight": true
+          },
+          {
+            "name": "Vercel",
+            "highlight": true
+          },
+          {
+            "name": "Postman",
+            "highlight": false
+          },
+          {
+            "name": "VS Code",
+            "highlight": false
+          }
         ]
       }
     ]
@@ -179,7 +257,7 @@
       "role": "Junior Executive, Front End (Full-Stack Contributions)",
       "company": "SM Technology IT Limited",
       "location": "Dhaka, Bangladesh",
-      "period": "April 2025 – Present",
+      "period": "April 2025 – December 2026",
       "type": "Full-Time",
       "responsibilities": [
         "Enhanced end-to-end data-fetching strategies, state management, and server-client communication, boosting application load performance by 25% (Core Web Vitals).",
